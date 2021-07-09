@@ -4,7 +4,7 @@
 - Single-phase power flow (Python)
 - Single-phase WLS state estimator (Python)
 
-## Next Steps
+## Next steps
 - Create documentation
 - Create APIs for SE service
 - Create interface to import PyPower grid data
